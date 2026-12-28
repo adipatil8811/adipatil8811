@@ -1,15 +1,22 @@
-
-    <svg width="576.5"  height="120" viewBox="0 0 576.5 120" fill="#0D1117" xmlns="http://www.w3.org/2000/svg">
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="205" viewBox="0 0 580 205" role="img" aria-label="GitHub statistics for adipatil8811">
+    <rect x="1" y="1" width="578" height="203" rx="12" fill="#0D1117" stroke="#8B5A18" stroke-width="2"/>
+    <text x="30" y="33" class="title">GITHUB STATISTICS</text>
     <style>
-    .text { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #E3A018 }
-    .small { font: 600 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #FFFFFF }
-    .gray { fill: #858585 }
+      .title { font: 700 17px Arial, sans-serif; fill: #E3A018; letter-spacing: 1px; }
+      .label { font: 600 11px Arial, sans-serif; fill: #A8B3C2; letter-spacing: 1px; }
+      .value { font: 700 25px Arial, sans-serif; fill: #FFFFFF; }
     </style>
-    <rect x="0.5" y="0.5" width="575.5" height="99%" rx="4.5" fill="#0D1117" stroke="#8B5A18"/>
-    <text x="25" y="45" class="text">Something went wrong! file an issue at https://tiny.one/readme-stats</text>
-    <text data-testid="message" x="25" y="55" class="text small">
-      <tspan x="25" dy="18">Resource not accessible by integration</tspan>
-      <tspan x="25" dy="18" class="gray">OK</tspan>
-    </text>
-    </svg>
-  
+    
+      <text x="34" y="68" class="label">PUBLIC REPOSITORIES</text>
+      <text x="34" y="102" class="value">16</text>
+    
+      <text x="305" y="68" class="label">TOTAL STARS EARNED</text>
+      <text x="305" y="102" class="value">0</text>
+    
+      <text x="34" y="139" class="label">TOTAL FORKS</text>
+      <text x="34" y="173" class="value">0</text>
+    
+      <text x="305" y="139" class="label">FOLLOWERS</text>
+      <text x="305" y="173" class="value">1</text>
+    
+  </svg>
