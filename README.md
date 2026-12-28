@@ -1,7 +1,7 @@
 # नमस्कार! I'm Aditya Sachin Patil
 
 <p align="center">
-  <img src="assets/github-banner.jpg" width="100%" alt="Aditya - Developer building technology with Indian heritage"/>
+  <img src="github-banner.jpg" width="100%" alt="Aditya - Developer building technology with Indian heritage"/>
 </p>
 
 <p align="center">
@@ -32,6 +32,18 @@ I'm a Computer Science & Engineering student passionate about building meaningfu
 </p>
 
 ### 🏰 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/adipatil8811/Maratha_Astra">
+    <img src="maratha-astra.jpg" width="32%" alt="Maratha Astra project"/>
+  </a>
+  <a href="https://github.com/adipatil8811/Finger_Pay">
+    <img src="fingerpay.jpg" width="32%" alt="FingerPay project"/>
+  </a>
+  <a href="https://github.com/adipatil8811/Voice-Locked-Vault-System">
+    <img src="interviewiq.jpg" width="32%" alt="AI project preview"/>
+  </a>
+</p>
 
 | Project | Description |
 |---|---|
