@@ -55,9 +55,7 @@ I'm a Computer Science & Engineering student passionate about building meaningfu
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <a href="https://github.com/adipatil8811">
-    <img src="https://github-readme-stats.vercel.app/api?username=adipatil8811&show_icons=true&theme=dark&bg_color=0D1117&title_color=E3A018&icon_color=E3A018&text_color=FFFFFF&border_color=8B5A18&rank_icon=github" height="180" alt="GitHub statistics card"/>
-  </a>
+  <img src="profile/stats.svg" width="100%" alt="GitHub statistics card"/>
 </p>
 
 ### 💻 Most Used Languages
