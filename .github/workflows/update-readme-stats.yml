@@ -1,6 +1,11 @@
 name: Update GitHub profile stats
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - ".github/workflows/update-readme-stats.yml"
   schedule:
     - cron: "17 3 * * *"
   workflow_dispatch:
