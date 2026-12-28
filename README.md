@@ -56,8 +56,16 @@ I'm a Computer Science & Engineering student passionate about building meaningfu
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=adipatil8811&show_icons=true&theme=dark&bg_color=0D1117&title_color=E3A018&icon_color=E3A018&text_color=FFFFFF&border_color=8B5A18&rank_icon=github" alt="GitHub statistics"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adipatil8811&layout=compact&theme=dark&bg_color=0D1117&title_color=E3A018&text_color=FFFFFF&border_color=8B5A18" alt="Most used languages"/>
 </p>
+
+### 💻 Most Used Languages
+
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=adipatil8811&theme=github_dark" alt="Most used languages by repository"/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=adipatil8811&theme=github_dark" alt="Most used languages by commits"/>
+</p>
+
+<sub>Language cards are generated from public repository and commit data; they may differ from total lines of code.</sub>
 
 ### 🔥 Contribution Streak
 
