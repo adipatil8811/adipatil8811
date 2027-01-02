@@ -26,7 +26,7 @@ I build software that connects thoughtful engineering with real-world problems.
 
 ### CONNECT
 
-[GitHub](https://github.com/adipatil8811) · [Maratha Astra](https://github.com/adipatil8811/Maratha-Astra) · [FingerPay](https://github.com/adipatil8811/FingerPay) · [Voice-Locked Vault](https://github.com/adipatil8811/Voice-Locked-Vault-System) · [Test Portal](https://github.com/adipatil8811/testportalgvt)
+[GitHub](https://github.com/adipatil8811)
 
 ---
 
