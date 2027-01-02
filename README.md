@@ -3,11 +3,6 @@
   <img src="https://raw.githubusercontent.com/adipatil8811/adipatil8811/main/assets/signature-banner.svg" alt="Aditya Patil — Design, Build, Iterate" width="100%" />
 </p>
 
-<!-- Profile banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:0F172A,50:1D4ED8,100:312E81&text=ADITYA%20PATIL&fontColor=FFFFFF&fontSize=48&fontAlignY=48&desc=DEVELOPER%20%7C%20AI%2FML%20%7C%20ENGINEERING&descAlignY=70&descSize=14" alt="Aditya Patil — Developer, AI/ML and Engineering" />
-</p>
-
 ### NOW
 
 - **Focused on:** Building practical, user-focused software
