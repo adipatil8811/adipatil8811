@@ -1,40 +1,80 @@
-# ADITYA PATIL
+<!-- Profile banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:0F172A,50:1D4ED8,100:312E81&text=ADITYA%20PATIL&fontColor=FFFFFF&fontSize=48&fontAlignY=48&desc=DEVELOPER%20%7C%20AI%2FML%20%7C%20ENGINEERING&descAlignY=70&descSize=14" alt="Aditya Patil — Developer, AI/ML and Engineering" />
+</p>
 
-**Computer Science & Engineering · Developer · AI/ML**
-
-I build software that connects thoughtful engineering with real-world problems.
-
-<p>
-  <img src="https://img.shields.io/badge/DEVELOPMENT-FULL--STACK-38BDF8?style=flat-square" alt="Full-stack development" />
-  <img src="https://img.shields.io/badge/INTEREST-AI%2FML-A78BFA?style=flat-square" alt="AI and ML" />
-  <img src="https://img.shields.io/badge/BUILDING-REAL--WORLD%20PROJECTS-34D399?style=flat-square" alt="Real-world projects" />
+<p align="center">
+  <a href="https://github.com/adipatil8811"><img src="https://img.shields.io/badge/GitHub-adipatil8811-181717?style=flat-square&logo=github" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/patil-adi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@adityapatil8811"><img src="https://img.shields.io/badge/Medium-Read%20my%20writing-000000?style=flat-square&logo=medium" alt="Medium" /></a>
 </p>
 
 ---
 
-### PROFILE
+### 01 / ABOUT
 
-- B.Tech student in Computer Science & Engineering
-- Exploring full-stack development, AI/ML, and data science
-- Interested in practical applications across software and IoT
+I'm Aditya, a Computer Science & Engineering student interested in building useful software at the intersection of **web development, AI/ML, and connected systems**.
 
-### TECH STACK
+I enjoy taking ideas from concept to implementation, learning through experimentation, and solving practical problems with technology.
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=700&color=38BDF8&center=false&vCenter=true&repeat=true&width=1000&height=42&lines=PYTHON+%E2%80%A2+JAVASCRIPT+%E2%80%A2+HTML%2FCSS+%E2%80%A2+REACT;NEXT.JS+%E2%80%A2+FLASK+%E2%80%A2+FLUTTER+%E2%80%A2+POSTGRESQL;SUPABASE+%E2%80%A2+GIT+%E2%80%A2+AI%2FML+%E2%80%A2+DATA+SCIENCE" alt="Animated technology stack" />
+### 02 / TECH STACK
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,nextjs,flask,flutter,postgres,supabase,git,github,vscode&perline=7" alt="Technology stack: Python, JavaScript, HTML, CSS, React, Next.js, Flask, Flutter, PostgreSQL, Supabase, Git, GitHub and VS Code" />
 </p>
 
-### CONNECT
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&repeat=true&width=700&height=35&lines=BUILDING+FULL-STACK+APPLICATIONS;EXPLORING+AI%2FML+AND+DATA+SCIENCE;LEARNING+BY+BUILDING+REAL+PROJECTS" alt="Building full-stack applications, exploring AI and learning by building" />
+</p>
+
+### 03 / SELECTED WORK
+
+| Project | What it explores |
+|---|---|
+| [Maratha Astra](https://github.com/adipatil8811/Maratha_Astra) | A digital heritage experience focused on Maratha history and cultural preservation. |
+| [FingerPay](https://github.com/adipatil8811/Finger_Pay) | An IoT-enabled biometric payment system using fingerprint authentication. |
+| [GVT Test Portal](https://github.com/adipatil8811/testportalgvt) | A web-based test portal designed to make assessments accessible. |
+| [Voice Deception Analysis](https://github.com/adipatil8811/Voice-Deception-Analysis) | Exploring voice signals and machine learning for deception analysis. |
+
+### 04 / CURRENTLY EXPLORING
+
+- Building practical full-stack applications
+- AI/ML, NLP, and data-driven solutions
+- Better software architecture and product development
+- Open-source collaboration and problem solving
+
+### 05 / DEVELOPER CONSOLE
+
+```bash
+$ whoami
+Aditya Patil
+
+$ interests
+Full-Stack Development | AI/ML | Data Science | IoT
+
+$ approach
+Learn -> Build -> Test -> Improve
+```
+
+### 06 / CODING & WRITING
+
+<p>
+  <a href="https://leetcode.com/u/AdiPatil8/"><img src="https://img.shields.io/badge/LeetCode-AdiPatil8-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode profile" /></a>
+  <a href="https://www.codechef.com/users/adi8811"><img src="https://img.shields.io/badge/CodeChef-adi8811-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef profile" /></a>
+  <a href="https://medium.com/@adityapatil8811"><img src="https://img.shields.io/badge/Medium-Articles-000000?style=flat-square&logo=medium" alt="Medium articles" /></a>
+</p>
+
+### 07 / CONNECT
 
 <p>
   <a href="https://github.com/adipatil8811"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/patil-adi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://medium.com/@adityapatil8811"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://leetcode.com/u/AdiPatil8/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="https://www.codechef.com/users/adi8811"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef" /></a>
   <a href="mailto:adityapatil8811@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-<sub>DESIGN · BUILD · ITERATE</sub>
+<p align="center">
+  <sub>DESIGN WITH INTENT · BUILD WITH PURPOSE · ITERATE WITH CARE</sub>
+</p>
