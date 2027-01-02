@@ -20,9 +20,9 @@ I build software that connects thoughtful engineering with real-world problems.
 
 ### TECH STACK
 
-<marquee behavior="scroll" direction="left" scrollamount="4">
-  <strong>Python&nbsp;&nbsp; · &nbsp;&nbsp;JavaScript&nbsp;&nbsp; · &nbsp;&nbsp;HTML/CSS&nbsp;&nbsp; · &nbsp;&nbsp;React&nbsp;&nbsp; · &nbsp;&nbsp;Next.js&nbsp;&nbsp; · &nbsp;&nbsp;Flask&nbsp;&nbsp; · &nbsp;&nbsp;Flutter&nbsp;&nbsp; · &nbsp;&nbsp;PostgreSQL&nbsp;&nbsp; · &nbsp;&nbsp;Supabase&nbsp;&nbsp; · &nbsp;&nbsp;Git</strong>
-</marquee>
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=700&color=38BDF8&center=false&vCenter=true&repeat=true&width=1000&height=42&lines=PYTHON+%E2%80%A2+JAVASCRIPT+%E2%80%A2+HTML%2FCSS+%E2%80%A2+REACT;NEXT.JS+%E2%80%A2+FLASK+%E2%80%A2+FLUTTER+%E2%80%A2+POSTGRESQL;SUPABASE+%E2%80%A2+GIT+%E2%80%A2+AI%2FML+%E2%80%A2+DATA+SCIENCE" alt="Animated technology stack" />
+</p>
 
 ### SELECTED WORK
 
