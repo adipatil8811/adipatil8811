@@ -1,3 +1,8 @@
+<!-- Signature banner -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/adipatil8811/adipatil8811/main/assets/signature-banner.svg" alt="Aditya Patil — Design, Build, Iterate" width="100%" />
+</p>
+
 <!-- Profile banner -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:0F172A,50:1D4ED8,100:312E81&text=ADITYA%20PATIL&fontColor=FFFFFF&fontSize=48&fontAlignY=48&desc=DEVELOPER%20%7C%20AI%2FML%20%7C%20ENGINEERING&descAlignY=70&descSize=14" alt="Aditya Patil — Developer, AI/ML and Engineering" />
@@ -34,10 +39,6 @@ I enjoy taking ideas from concept to implementation, learning through experiment
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&repeat=true&width=700&height=35&lines=BUILDING+FULL-STACK+APPLICATIONS;EXPLORING+AI%2FML+AND+DATA+SCIENCE;LEARNING+BY+BUILDING+REAL+PROJECTS" alt="Building full-stack applications, exploring AI and learning by building" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/adipatil8811/adipatil8811/main/assets/section-divider.svg" alt="" width="100%" />
 </p>
 
 <p align="center">
@@ -85,10 +86,6 @@ Learn -> Build -> Test -> Improve
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/adipatil8811/adipatil8811/main/assets/section-divider.svg" alt="" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/adipatil8811/adipatil8811/main/assets/signature-banner.svg" alt="Aditya Patil — Design, Build, Iterate" width="100%" />
 </p>
 
 ### CONTRIBUTION ACTIVITY
